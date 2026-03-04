@@ -28,6 +28,7 @@
 <img src="./assets/glitch.svg" width="100%" height="4px" alt="neon divider"/>
 
 ### 🚀 Projects
+- 🩺 **[AI-Assisted Cervical Cancer Cytology](https://github.com/PritamTheCoder/cervical_cytology_ai.git)** - End-to-End Clinical Workflow Simulation (PoC)
 - 🛠️ **[Yolo-Forge](https://github.com/PritamTheCoder/YOLO-Forge.git)** - Scanning, Converting, Splitting, & Augmenting YOLO datasets
 - 🗿 **[Midas Depth Texture Mask API](https://github.com/PritamTheCoder/midas-depth-texture-mask-api.git)** - API for Structure and depth
 - 🐶 **[Cat vs Dog Classifier](https://github.com/PritamTheCoder/Cats_vs_Dogs_CNN.git)** — CNN model to classify cats & dogs  
