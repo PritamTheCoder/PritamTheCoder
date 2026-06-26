@@ -3,7 +3,7 @@
 
 <img src="./assets/mainframe.svg" width="100%" height="4px" alt="neon divider"/>
 
-### 🌌 About Me
+### 🌌 About Me 
 - 🔭 Exploring **AI/ML & Computer Vision**  
 - 💡 Passionate about building things that **push the limits of automation**  
 - 🌱 Constantly experimenting, failing, learning, repeating 🚀  
