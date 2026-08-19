@@ -1,5 +1,5 @@
 <h1 align="center">🤖 Hey, I'm Pritam 👋</h1>
-<h3 align="center">AI-curious | Creative Coder | Vision Enthusiast </h3>
+<h3 align="center">AI-Engineer | Creative Coder | Vision Researcher </h3>
 
 <img src="./assets/mainframe.svg" width="100%" height="4px" alt="neon divider"/>
 
