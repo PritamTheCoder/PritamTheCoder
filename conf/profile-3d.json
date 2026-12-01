@@ -1,0 +1,24 @@
+[
+  {
+    "type": "normal",
+    "fileName": "pritam-dark.svg",
+    "backgroundColor": "transparent",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#ffb066",
+    "weakColor": "#7d8590",
+    "radarColor": "#ff8a3d",
+    "growingAnimation": true,
+    "contribColors": ["#161b22", "#4a1d0c", "#8f3510", "#e3611c", "#ffb066"]
+  },
+  {
+    "type": "normal",
+    "fileName": "pritam-light.svg",
+    "backgroundColor": "transparent",
+    "foregroundColor": "#1f2328",
+    "strongColor": "#c2410c",
+    "weakColor": "#656d76",
+    "radarColor": "#ea580c",
+    "growingAnimation": true,
+    "contribColors": ["#ebedf0", "#fed7aa", "#fdba74", "#f97316", "#c2410c"]
+  }
+]
