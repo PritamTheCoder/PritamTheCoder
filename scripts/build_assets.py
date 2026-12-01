@@ -76,20 +76,41 @@ PROJECTS = [
 
 # Tech dock injected into the 3D skyline. Only tools verified in the repos.
 DOCK = [
-    ("VISION", ["siPytorch", "siOpencv", "siScikitlearn", "siNumpy"]),
-    ("SERVE", ["siFastapi", "siFlask", "siMysql", "siPhp"]),
-    ("CODE", ["siPython", "siC", "siOpenjdk", "siJavascript"]),
-    ("WEB", ["siHtml5", "siCss3"]),
+    ("LANG", ["siPython", "siC", "siOpenjdk", "siJavascript", "siPhp"]),
+    ("ML", ["siPytorch", "siOpencv", "siScikitlearn", "siNumpy", "siScipy", "siJupyter"]),
+    ("AI OPS", ["siLangchain", "langgraph", "siPydantic"]),
+    ("UI", ["siReact", "siVite", "siHtml5", "siCss3"]),
+    ("API", ["siFastapi", "siFlask", "siNodedotjs", "siMysql"]),
+    ("DEVOPS", ["siDocker", "siGithubactions", "siGit", "siPytest", "siLinux", "siApple"]),
 ]
+# No simple-icons mark exists for LangGraph: an authored node-graph glyph, not their logo.
+CUSTOM_ICONS = {
+    "langgraph": dict(
+        title="LangGraph", hex="1C3C3C",
+        path=(
+            "M2 5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+            "M16 8a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+            "M6 19.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+            "M6.4 4.2L18.6 7.1L18.2 8.9L6 6Z"
+            "M4.3 6.6L6 6.1L9.9 18.6L8.2 19.1Z"
+            "M18.3 9.1L19.6 10.2L10.7 20.4L9.4 19.3Z"
+        ),
+    ),
+}
 # Wordmark logos are unreadable at icon size; give them more room.
 ICON_SCALE = {"siMysql": 1.4, "siPhp": 1.35}
-ICON_TITLE = {"siOpenjdk": "Java", "siCss3": "CSS", "siHtml5": "HTML"}
+ICON_TITLE = {"siOpenjdk": "Java", "siCss3": "CSS", "siHtml5": "HTML", "siApple": "macOS"}
 # Brand colors that vanish on one of the backgrounds get a theme-safe stand-in.
 ICON_FIX = {
     "siFlask": {"dark": "mono", "light": "mono"},
     "siOpenjdk": {"dark": "mono", "light": "mono"},
+    "siApple": {"dark": "mono", "light": "mono"},
+    "siLangchain": {"dark": "mono", "light": "mono"},
+    "langgraph": {"dark": "mono", "light": "mono"},
     "siNumpy": {"dark": "#4DABCF", "light": "#013243"},
     "siC": {"light": "#3B4A6B"},
+    "siReact": {"light": "#087EA4"},
+    "siScipy": {"light": "#4B79B8"},
 }
 
 
@@ -363,18 +384,18 @@ def tile(icon, t, color=None):
 def dock(icons, t):
     """Fragment injected into the 3D contribution SVG (1280 wide canvas)."""
     c = THEMES[t]
-    step, scale = 54, 1.5
-    w = 115 + step * max(len(k) for _, k in DOCK) + 14
+    step, scale = 46, 1.25
+    w = 115 + step * max(len(k) for _, k in DOCK) + 12
     x, y = 1245 - w, 142
-    row_h = 60
-    h = 40 + row_h * len(DOCK) - 20
+    row_h = 50
+    h = 40 + row_h * (len(DOCK) - 1) + 30
     out = [f'<g id="tech-stack-dock" xmlns="http://www.w3.org/2000/svg">']
     out.append(
         f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16" fill="{c["surface"]}" '
         f'fill-opacity="{0.6 if t == "dark" else 0.85}" stroke="{c["line"]}" stroke-width="1"/>'
     )
     for i, (label, keys) in enumerate(DOCK):
-        ry = y + 46 + i * row_h
+        ry = y + 44 + i * row_h
         out.append(
             f'<text x="{x + 25}" y="{ry}" font-family="Ubuntu, -apple-system, sans-serif" font-size="12.5px" '
             f'font-weight="600" fill="{c["muted"]}" letter-spacing="1.5px">{label}</text>'
@@ -387,7 +408,7 @@ def dock(icons, t):
             k_scale = scale * ICON_SCALE.get(k, 1)
             off = 12 * (k_scale - scale)  # keep oversized marks centred on the slot
             out.append(
-                f'<g transform="translate({x + 115 + j * step - off:.1f}, {ry - 25 - off:.1f}) scale({k_scale:g})"><title>{title}</title>'
+                f'<g transform="translate({x + 115 + j * step - off:.1f}, {ry - 20 - off:.1f}) scale({k_scale:g})"><title>{title}</title>'
                 f'<path fill="{col}" d="{ic["path"]}"/></g>'
             )
     out.append("</g>")
@@ -398,13 +419,15 @@ def dock(icons, t):
 def load_icons(icons_dir):
     import subprocess
 
-    keys = sorted({k for _, ks in DOCK for k in ks} | {"siGmail", "siLinkedin"})
+    keys = sorted(({k for _, ks in DOCK for k in ks} | {"siGmail", "siLinkedin"}) - set(CUSTOM_ICONS))
     js = (
         "const si=require(process.argv[1]);const o={};"
         f"for(const k of {json.dumps(keys)}){{const i=si[k];o[k]={{title:i.title,hex:i.hex,path:i.path}}}}"
         "process.stdout.write(JSON.stringify(o))"
     )
-    return json.loads(subprocess.check_output(["node", "-e", js, icons_dir]))
+    icons = json.loads(subprocess.check_output(["node", "-e", js, icons_dir]))
+    icons.update(CUSTOM_ICONS)
+    return icons
 
 
 def main():

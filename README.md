@@ -24,7 +24,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/pritam-dark.svg" />
-    <img src="./profile-3d-contrib/pritam-light.svg" width="100%" alt="3D contribution skyline with tech stack: PyTorch, OpenCV, scikit-learn, NumPy, FastAPI, Flask, MySQL, PHP, Python, C, Java, JavaScript, HTML, CSS" />
+    <img src="./profile-3d-contrib/pritam-light.svg" width="100%" alt="3D contribution skyline with tech stack. Languages: Python, C, Java, JavaScript, PHP. ML: PyTorch, OpenCV, scikit-learn, NumPy, SciPy, Jupyter. AI ops: LangChain, LangGraph, Pydantic. UI: React, Vite, HTML, CSS. API: FastAPI, Flask, Node.js, MySQL. DevOps: Docker, GitHub Actions, Git, pytest, Linux, macOS." />
   </picture>
 </div>
 
