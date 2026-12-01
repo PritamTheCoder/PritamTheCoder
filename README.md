@@ -1,227 +1,48 @@
-<h1 align="center">🤖 Hey, I'm Pritam 👋</h1>
-<h3 align="center">AI-Engineer | Creative Coder | Vision Researcher </h3>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Righteous&size=28&duration=2800&pause=1400&color=FF8A3D&center=true&vCenter=true&width=680&height=52&lines=Hey+there,+I'm+Pritam.;AI+engineer.+Vision+researcher.;All+models+are+wrong,+but+some+are+useful.+%E2%80%94+Box" />
+    <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=28&duration=2800&pause=1400&color=C2410C&center=true&vCenter=true&width=680&height=52&lines=Hey+there,+I'm+Pritam.;AI+engineer.+Vision+researcher.;All+models+are+wrong,+but+some+are+useful.+%E2%80%94+Box" alt="Hey there, I'm Pritam. AI engineer. Vision researcher. All models are wrong, but some are useful. (George Box)" />
+  </picture>
+</div>
 
-<img src="./assets/mainframe.svg" width="100%" height="4px" alt="neon divider"/>
+<br/>
 
-### 🌌 About Me 
-- 🔭 Exploring **AI/ML & Computer Vision**  
-- 💡 Passionate about building things that **push the limits of automation**  
-- 🌱 Constantly experimenting, failing, learning, repeating 🚀  
-- 🎵 Outside code: Drummer | Guitarist | Martial Artist (Jeet Kune Do) | Art Nerd  
-- ⚡ *“Neural networks are like jokes: if you have to explain them, they’re not deep enough.”* 😂  
-
-<img src="./assets/highfreq.svg" width="100%" height="8px" alt="neon divider"/>
-
-### ⚙️ Tech Stack
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/avatar-dark.svg" />
+    <img src="./assets/avatar-light.svg" height="175" alt="Pixel portrait of Pritam inside a detection box" />
+  </picture>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=PritamTheCoder&hide_border=true&card_width=495&card_height=175&background=00000000&stroke=30363D&ring=FF8A3D&fire=FF8A3D&currStreakNum=FFB066&currStreakLabel=FF8A3D&sideNums=E6EDF3&sideLabels=8B949E&dates=7D8590" />
+    <img src="https://streak-stats.demolab.com?user=PritamTheCoder&hide_border=true&card_width=495&card_height=175&background=00000000&stroke=D0D7DE&ring=C2410C&fire=EA580C&currStreakNum=C2410C&currStreakLabel=C2410C&sideNums=1F2328&sideLabels=57606A&dates=57606A" height="175" alt="GitHub contribution streak" />
+  </picture>
 </p>
 
-<img src="./assets/glitch.svg" width="100%" height="4px" alt="neon divider"/>
+<br/>
 
-### 🚀 Projects
-- 🩺 **[AI-Assisted Cervical Cancer Cytology](https://github.com/PritamTheCoder/cervical_cytology_ai.git)** - End-to-End Clinical Workflow Simulation (PoC)
-- 🛠️ **[Yolo-Forge](https://github.com/PritamTheCoder/YOLO-Forge.git)** - Scanning, Converting, Splitting, & Augmenting YOLO datasets
-- 🗿 **[Midas Depth Texture Mask API](https://github.com/PritamTheCoder/midas-depth-texture-mask-api.git)** - API for Structure and depth
-- 🐶 **[Cat vs Dog Classifier](https://github.com/PritamTheCoder/Cats_vs_Dogs_CNN.git)** — CNN model to classify cats & dogs  
-- 🎮 **[Starlight Collector](https://github.com/PritamTheCoder/Starlight_Collector.git)** — A Java game built from scratch  
-- 🌐 **[Mentexa](https://github.com/PritamTheCoder/Mentexa.git)** — Mental Health Partner  
-- 🔢 **[Goldbach Conjecture Visualizer](https://github.com/PritamTheCoder/GoldbachConjecture.git)** — Programming meets math curiosity
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/pritam-dark.svg" />
+    <img src="./profile-3d-contrib/pritam-light.svg" width="100%" alt="3D contribution skyline with tech stack: PyTorch, OpenCV, scikit-learn, NumPy, FastAPI, Flask, MySQL, PHP, Python, C, Java, JavaScript, HTML, CSS" />
+  </picture>
+</div>
 
-> *“Artificial Intelligence is no match for natural stupidity… but I’m working on it.”* 😏  
+<br/>
 
-<img src="./assets/divider-neon.svg" width="100%" height="4px" alt="neon divider"/>
-
-## 🧠 Neural Network Labyrinth — Interactive Story 🎮
-
-
-<details>
-  <summary>🌟 Start the Adventure</summary>
-
-  You wake up inside a **Neural Network Labyrinth** 🧠⚡.  
-  Two glowing doors stand before you:
-
-  - 🚪 [Go Left → ReLU Gate](#relu-gate)  
-  - 🚪 [Go Right → Sigmoid Tunnel](#sigmoid-tunnel)
-
-</details>
-
-<img src="./assets/pulsebar.svg" width="100%" height="4px" alt="divider"/>
-
-<a name="relu-gate"></a>
-<details>
-  <summary>🟢 ReLU Gate</summary>
-
-  ⚡ *ZAP!* Energy surges through your neurons.  
-  The gradients flow freely and the path brightens.
-
-  Suddenly, two paths appear:
-  - 🌉 [Cross Dropout Bridge](#dropout-bridge)  
-  - 👾 [Face the Overfitting Monster](#overfitting-monster)
-
-  🌀 **Easter Egg:** You spot a faint ghostly shape... it's **The Gradient Ghost**!  
-  It whispers: *"Initialize wisely, or vanish like me..."* 👻
-
-</details>
-
-<img src="./assets/highfreq.svg" width="100%" height="4px" alt="divider"/>
-
-<a name="sigmoid-tunnel"></a>
-<details>
-  <summary>🔴 Sigmoid Tunnel</summary>
-
-  Oh no 😱 — you entered **Sigmoid Tunnel** and hit a **Vanishing Gradient** trap.  
-  You wander in tiny decimal steps... until 🦸 **Adam Optimizer** swoops in.
-
-  Two options lie ahead:
-  - 🏞️ [Follow Adam through Optimizer Valley](#optimizer-valley)  
-  - 🕳️ [Hide in Regularization Cave](#regularization-cave)
-
-  🐱‍👓 **Easter Egg:** Suddenly, **Quantum Cat** appears! It’s both trained and untrained at the same time.  
-  It gives you a mysterious tip: *“Collapse your loss wave wisely.”*
-
-</details>
-
-<img src="./assets/mainframe.svg" width="100%" height="4px" alt="divider"/>
-
-<a name="dropout-bridge"></a>
-<details>
-  <summary>🌉 Dropout Bridge</summary>
-
-  💫 The **Dropout Fairy** appears! She removes random planks from the bridge.  
-  Your survival depends on your **random seed**… 🧪
-
-  Possible outcomes:
-  - 🎲 You slipped, but **BatchNorm** saved you mid-fall!  
-  - 🎲 You walked flawlessly like a well-regularized model.  
-  - 🎲 You fell… but **Quantum Cat** rewound time. 🐱‍👓✨
-
-  ➡️ Proceed to:
-  - 🌲 [BatchNorm Forest](#batchnorm-forest)
-
-</details>
-
-<img src="./assets/highfreq.svg" width="100%" height="4px" alt="divider"/>
-
-<a name="overfitting-monster"></a>
-<details>
-  <summary>👾 Overfitting Monster</summary>
-
-  The monster memorizes your every move! 😱  
-  You summon **Early Stopping** ⏹️ to defeat it after 3 patience epochs.
-
-  ➡️ Continue your journey:
-  - 🌲 [BatchNorm Forest](#batchnorm-forest)
-
-</details>
-
-<img src="./assets/pulsebar.svg" width="100%" height="4px" alt="divider"/>
-
-<a name="optimizer-valley"></a>
-<details>
-  <summary>🏞️ Optimizer Valley</summary>
-
-  You ride Adam’s momentum 💨 through valleys and hills.  
-  Suddenly, **Learning Rate Scheduler** slows you down...
-
-  ➡️ Climb towards:
-  - ⛰️ [Convergence Peak](#convergence-peak)
-
-</details>
-
-<img src="./assets/mainframe.svg" width="100%" height="4px" alt=" divider"/>
-
-<a name="regularization-cave"></a>
-<details>
-  <summary>🕳️ Regularization Cave</summary>
-
-  Inside, **L2 Regularizer** offers you a deal:  
-  “Give me weight decay, and I’ll grant you generalization.” ✨
-
-  ➡️ Emerge to:
-  - ⛰️ [Convergence Peak](#convergence-peak)
-
-</details>
-
-<img src="./assets/red.svg" width="100%" height="4px" alt="red bar"/>
-
-<a name="batchnorm-forest"></a>
-<details>
-  <summary>🌲 BatchNorm Forest</summary>
-
-  The forest normalizes your steps 🌿.  
-  Your learning stabilizes and accelerates. Ahead, a glowing peak rises…
-
-  ➡️ Climb to:
-  - ⛰️ [Convergence Peak](#convergence-peak)
-
-</details>
-
-<img src="./assets/pulsebar.svg" width="100%" height="4px" alt="pulse bar"/>
-
-<a name="convergence-peak"></a>
-<details>
-  <summary>⛰️ Convergence Peak — Final Level</summary>
-
-  🎯 You’ve reached the **Global Minimum**.  
-  Your loss is low, your accuracy is high, and your soul is regularized. 🧘
-
-  > 🧠 “Training myself, one epoch at a time.” ✨
-
-  🥳 **Congratulations, Hero of the Labyrinth!**
-
-</details>
-
-<img src="./assets/mainframe.svg" width="100%" height="4px" alt="neon divider"/>
-
-### 👻 Secret Layer
-<details>
-  <summary>🫣 Tap to Reveal the Hidden Chamber</summary>
-
-       ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⣤⣤⣤⣶⣦⣤⣄⡀
-       ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀
-       👻 "404 Gradient Not Found"  
-       🤖 AI Pun: "Why did the neuron get fired?  
-       ...Too many improper activations."
-
-</details>
-
-<img src="./assets/pulsebar.svg" width="100%" height="4px" alt="neon divider"/>
-
-### 📊 GitHub Analytics
 <p align="center">
-  <!-- GitHub Profile Summary Cards -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PritamTheCoder&theme=radical" width="90%"/>
- 
-  <!-- Stats + Streak + Languages -->
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=PritamTheCoder&show_icons=true&include_all_commits=true&theme=radical" height="170" />
-
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/label-dark.svg" /><img src="./assets/work/label-light.svg" width="824" alt="Work: selected builds" /></picture><br/>
+  <a href="https://github.com/PritamTheCoder/cervical_cytology_ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/cervical-cytology-dark.svg" /><img src="./assets/work/cervical-cytology-light.svg" width="824" alt="AI-Assisted Cervical Cancer Cytology: end-to-end clinical workflow simulation, proof of concept" /></picture></a><br/>
+  <a href="https://github.com/PritamTheCoder/YOLO-Forge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/yolo-forge-dark.svg" /><img src="./assets/work/yolo-forge-light.svg" width="410" alt="YOLO-Forge: scan, convert, split and augment YOLO datasets" /></picture></a> <a href="https://github.com/PritamTheCoder/midas-depth-texture-mask-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/midas-depth-dark.svg" /><img src="./assets/work/midas-depth-light.svg" width="410" alt="MiDaS Depth Texture Mask API: structure and depth masks, served over an API" /></picture></a><br/>
+  <a href="https://github.com/PritamTheCoder/Cats_vs_Dogs_CNN"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/cats-vs-dogs-dark.svg" /><img src="./assets/work/cats-vs-dogs-light.svg" width="410" alt="Cat vs Dog Classifier: a CNN that tells cats from dogs" /></picture></a> <a href="https://github.com/PritamTheCoder/Starlight_Collector"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/starlight-collector-dark.svg" /><img src="./assets/work/starlight-collector-light.svg" width="410" alt="Starlight Collector: a Java Swing game built from scratch" /></picture></a><br/>
+  <a href="https://github.com/PritamTheCoder/Mentexa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/mentexa-dark.svg" /><img src="./assets/work/mentexa-light.svg" width="410" alt="Mentexa: a mental health partner for the web" /></picture></a> <a href="https://github.com/PritamTheCoder/GoldbachConjecture"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/goldbach-dark.svg" /><img src="./assets/work/goldbach-light.svg" width="410" alt="Goldbach Conjecture Visualizer: programming meets math curiosity" /></picture></a>
 </p>
 
-<img src="./assets/divider-neon.svg" width="100%" height="4px" alt="neon divider"/>
+<br/>
 
-### 📫 Connect With Me
 <p align="center">
-  <a href="mailto:pritamthapaly0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/pritam-thapa-94640a32b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
-
-<img src="./assets/pulsebar.svg" width="100%" height="8px" alt="neon divider"/>
-
-<p align="center">✨ “Training myself, one epoch at a time.” ✨</p>
-
-<img src="./assets/pulsebar.svg" width="100%" height="8px" alt="neon divider"/>
-
-### 🧠 Final Words of Wisdom
-<p align="center">
-  <em>“We can only see a short distance ahead, but we can see plenty there that needs to be done.”</em>  
-  — <strong>Alan Turing</strong>  
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/label-dark.svg" /><img src="./assets/connect/label-light.svg" height="46" alt="Connect" /></picture>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:pritamthapaly0@gmail.com" title="Mail"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/mail-dark.svg" /><img src="./assets/connect/mail-light.svg" height="46" width="46" alt="Mail" /></picture></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/pritam-thapa-94640a32b/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/linkedin-dark.svg" /><img src="./assets/connect/linkedin-light.svg" height="46" width="46" alt="LinkedIn" /></picture></a>
 </p>
