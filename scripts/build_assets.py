@@ -17,6 +17,7 @@ Icons come from the simple-icons npm package (pass --icons <node_modules/simple-
 """
 
 import argparse
+from xml.sax.saxutils import escape
 import json
 import os
 import shutil
@@ -76,15 +77,28 @@ PROJECTS = [
 
 # Tech dock injected into the 3D skyline. Only tools verified in the repos.
 DOCK = [
-    ("LANG", ["siPython", "siC", "siOpenjdk", "siJavascript", "siPhp"]),
+    ("LANG", ["java", "siPython", "siC", "siJavascript", "siPhp"]),
     ("ML", ["siPytorch", "siOpencv", "siScikitlearn", "siNumpy", "siScipy", "siJupyter"]),
-    ("AI OPS", ["siLangchain", "langgraph", "siPydantic"]),
-    ("UI", ["siReact", "siVite", "siHtml5", "siCss3"]),
-    ("API", ["siFastapi", "siFlask", "siNodedotjs", "siMysql"]),
-    ("DEVOPS", ["siDocker", "siGithubactions", "siGit", "siPytest", "siLinux", "siApple"]),
+    ("LLM", ["siHuggingface", "siOpenai", "siOllama", "siLangchain", "langgraph", "siPydantic"]),
+    ("MLOPS", ["siMlflow", "siWeightsandbiases"]),
+    ("FRONTEND", ["siReact", "siVite", "siStreamlit", "siHtml5", "siCss3"]),
+    ("BACKEND", ["siFastapi", "siFlask", "siNodedotjs", "siCelery"]),
+    ("DATA", ["siPostgresql", "siMysql", "siRedis"]),
+    ("DEVOPS", ["siDocker", "siGithubactions", "siGit", "siPytest"]),
+    ("OS", ["siLinux", "siApple"]),
 ]
-# No simple-icons mark exists for LangGraph: an authored node-graph glyph, not their logo.
+# Java's official mark is trademarked and absent from simple-icons: an authored steaming cup.
 CUSTOM_ICONS = {
+    "java": dict(
+        title="Java", hex="E76F00",
+        path=(
+            "M3.5 9.5h13.5v4.2a6.3 6.3 0 0 1-6.3 6.3h-.9a6.3 6.3 0 0 1-6.3-6.3Z"
+            "M17 10.6h1.6a2.9 2.9 0 0 1 0 5.8H16.6v-1.7h2a1.2 1.2 0 0 0 0-2.4H17Z"
+            "M2.5 21.4h16.5v1.6H2.5Z"
+            "M7.6 1.6c-1.5 1.6 1.3 2.9-.1 4.9l-1-.7c.8-1.2-1.6-2.4.1-4.7Z"
+            "M11.6 1c-1.5 1.6 1.3 2.9-.1 4.9l-1-.7c.8-1.2-1.6-2.4.1-4.7Z"
+        ),
+    ),
     "langgraph": dict(
         title="LangGraph", hex="1C3C3C",
         path=(
@@ -98,14 +112,19 @@ CUSTOM_ICONS = {
     ),
 }
 # Wordmark logos are unreadable at icon size; give them more room.
-ICON_SCALE = {"siMysql": 1.4, "siPhp": 1.35}
-ICON_TITLE = {"siOpenjdk": "Java", "siCss3": "CSS", "siHtml5": "HTML", "siApple": "macOS"}
+ICON_SCALE = {"siMysql": 1.55, "siPhp": 1.35}
+ICON_TITLE = {"siOpenai": "OpenAI API", "siCss3": "CSS", "siHtml5": "HTML", "siApple": "macOS", "siPostgresql": "PostgreSQL"}
 # Brand colors that vanish on one of the backgrounds get a theme-safe stand-in.
 ICON_FIX = {
     "siFlask": {"dark": "mono", "light": "mono"},
-    "siOpenjdk": {"dark": "mono", "light": "mono"},
+    "java": {"light": "#B35500"},
+    "siPostgresql": {"dark": "#6E9BD1"},
     "siApple": {"dark": "mono", "light": "mono"},
     "siLangchain": {"dark": "mono", "light": "mono"},
+    "siOpenai": {"dark": "mono", "light": "mono"},
+    "siOllama": {"dark": "mono", "light": "mono"},
+    "siWeightsandbiases": {"light": "#B88600"},
+    "siHuggingface": {"light": "#E0A800"},
     "langgraph": {"dark": "mono", "light": "mono"},
     "siNumpy": {"dark": "#4DABCF", "light": "#013243"},
     "siC": {"light": "#3B4A6B"},
@@ -384,10 +403,10 @@ def tile(icon, t, color=None):
 def dock(icons, t):
     """Fragment injected into the 3D contribution SVG (1280 wide canvas)."""
     c = THEMES[t]
-    step, scale = 46, 1.25
+    step, scale = 44, 1.12
     w = 115 + step * max(len(k) for _, k in DOCK) + 12
     x, y = 1245 - w, 142
-    row_h = 50
+    row_h = 40
     h = 40 + row_h * (len(DOCK) - 1) + 30
     out = [f'<g id="tech-stack-dock" xmlns="http://www.w3.org/2000/svg">']
     out.append(
@@ -404,11 +423,11 @@ def dock(icons, t):
             ic = icons[k]
             fix = ICON_FIX.get(k, {}).get(t)
             col = c["mono_icon"] if fix == "mono" else (fix or "#" + ic["hex"])
-            title = ICON_TITLE.get(k, ic["title"])
+            title = escape(ICON_TITLE.get(k, ic["title"]))  # e.g. "Weights & Biases"
             k_scale = scale * ICON_SCALE.get(k, 1)
             off = 12 * (k_scale - scale)  # keep oversized marks centred on the slot
             out.append(
-                f'<g transform="translate({x + 115 + j * step - off:.1f}, {ry - 20 - off:.1f}) scale({k_scale:g})"><title>{title}</title>'
+                f'<g transform="translate({x + 115 + j * step - off:.1f}, {ry - 17.5 - off:.1f}) scale({k_scale:g})"><title>{title}</title>'
                 f'<path fill="{col}" d="{ic["path"]}"/></g>'
             )
     out.append("</g>")
