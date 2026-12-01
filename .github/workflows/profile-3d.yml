@@ -12,7 +12,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
@@ -20,7 +20,7 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: conf/profile-3d.json
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.x"
 
